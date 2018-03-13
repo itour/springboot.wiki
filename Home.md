@@ -1,6 +1,6 @@
 Welcome to the springboot wiki!
 
-
+```
 input {
 file {
 type => "BIND_DNS"
@@ -42,3 +42,4 @@ cluster => "elasticsearch"
       match => [ "timestamp", "dd-MMM-YYYY HH:mm:ss.SSS" ]
     }
   }
+```
